@@ -1,0 +1,2 @@
+
+  PKK_Futsal -> C:\Users\Zayyan Mubarok\source\repos\PKK_Futsal\PKK_Futsal\bin\Debug\PKK_Futsal.exe

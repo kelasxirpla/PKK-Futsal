@@ -1,0 +1,313 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{52E45DA9-FBF5-4A5A-B828-6450362CBEF6}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>PKK_Futsal</RootNamespace>
+    <AssemblyName>PKK_Futsal</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Guna.UI2, Version=2.0.4.7, Culture=neutral, PublicKeyToken=8b9d14aa5142e261, processorArchitecture=MSIL">
+      <HintPath>..\packages\Guna.UI2.WinForms.2.0.4.7\lib\net472\Guna.UI2.dll</HintPath>
+    </Reference>
+    <Reference Include="MySql.Data, Version=8.0.15.0, Culture=neutral, PublicKeyToken=c5687fc88969c44d, processorArchitecture=MSIL" />
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Design" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="DB.cs" />
+    <Compile Include="ModalKeluar.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ModalKeluar.Designer.cs">
+      <DependentUpon>ModalKeluar.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UITheme.cs" />
+    <Compile Include="UIHelper.cs" />
+    <Compile Include="StatusUpdater.cs" />
+    <Compile Include="FDashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FDashboard.Designer.cs">
+      <DependentUpon>FDashboard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FDashboardPetugas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FDashboardPetugas.Designer.cs">
+      <DependentUpon>FDashboardPetugas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Fadmin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Fadmin.Designer.cs">
+      <DependentUpon>Fadmin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FDatapetugas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FDatapetugas.Designer.cs">
+      <DependentUpon>FDatapetugas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FLapang.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FLapang.Designer.cs">
+      <DependentUpon>FLapang.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FLogin.Designer.cs">
+      <DependentUpon>FLogin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FPengguna.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FPengguna.Designer.cs">
+      <DependentUpon>FPengguna.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Fpetugas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Fpetugas.Designer.cs">
+      <DependentUpon>Fpetugas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRegist.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRegist.Designer.cs">
+      <DependentUpon>FRegist.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FTransaksi.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FTransaksi.Designer.cs">
+      <DependentUpon>FTransaksi.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FTransaksiAdmin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FTransaksiAdmin.Designer.cs">
+      <DependentUpon>FTransaksiAdmin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FDetailTransaksi.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FDetailTransaksi.Designer.cs">
+      <DependentUpon>FDetailTransaksi.cs</DependentUpon>
+    </Compile>
+    <Compile Include="KF.cs" />
+    <Compile Include="lapangan.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="lapangan.Designer.cs">
+      <DependentUpon>lapangan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FBooking.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FBooking.Designer.cs">
+      <DependentUpon>FBooking.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modal.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modal.Designer.cs">
+      <DependentUpon>Modal.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modalhps.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modalhps.Designer.cs">
+      <DependentUpon>Modalhps.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FLapangan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FLapangan.Designer.cs">
+      <DependentUpon>FLapangan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modalpgna.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modalpgna.Designer.cs">
+      <DependentUpon>Modalpgna.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="Fadmin.resx">
+      <DependentUpon>Fadmin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FDashboard.resx">
+      <DependentUpon>FDashboard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FDashboardPetugas.resx">
+      <DependentUpon>FDashboardPetugas.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FDatapetugas.resx">
+      <DependentUpon>FDatapetugas.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FDetailTransaksi.resx">
+      <DependentUpon>FDetailTransaksi.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FLapang.resx">
+      <DependentUpon>FLapang.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FLapangan.resx">
+      <DependentUpon>FLapangan.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FLogin.resx">
+      <DependentUpon>FLogin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FPengguna.resx">
+      <DependentUpon>FPengguna.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Fpetugas.resx">
+      <DependentUpon>Fpetugas.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRegist.resx">
+      <DependentUpon>FRegist.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FTransaksi.resx">
+      <DependentUpon>FTransaksi.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="lapangan.resx">
+      <DependentUpon>lapangan.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FBooking.resx">
+      <DependentUpon>FBooking.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modal.resx">
+      <DependentUpon>Modal.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modalhps.resx">
+      <DependentUpon>Modalhps.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ModalKeluar.resx">
+      <DependentUpon>ModalKeluar.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modalpgna.resx">
+      <DependentUpon>Modalpgna.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Screenshot 2025-10-05 163500.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="verified.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Delete.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ChatGPT Image May 5, 2026, 08_10_23 AM.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ChatGPT Image May 5, 2026, 08_27_30 AM.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ChatGPT Image May 5, 2026, 08_34_27 AM.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\WhatsApp Image 2026-02-06 at 22.19.21.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\WhatsApp Image 2026-05-05 at 14.51.47.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\WhatsApp Image 2026-05-05 at 14.53.22.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Search_48px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Phone_48px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Phone_48px1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\User_48px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Edit_48px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Trash_48px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ATM_48px.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
